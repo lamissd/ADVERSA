@@ -5,9 +5,9 @@
 |---|---|
 | Project | ADVERSA: Adaptive Multi-Agent Cybersecurity Simulation and Learning Framework |
 | Type | Second-year engineering project, ENSI |
-| Students | _name A_, _name B_ |
-| Supervisor | _name_ |
-| Period | 21 December 2026 to 30 May 2027 |
+| Students | Lamiss Dachraoui, Yasmine Benkhalifa |
+| Supervisor | Mme Mariem Bouchaala |
+| Period | December 2026 to May 2027 |
 
 ## 1.2 Idea
 Several defenders learn to detect the same set of attacks in different ways. An evaluator measures each defender on each attack type. A selector uses these results to choose the best defender for every attack.
